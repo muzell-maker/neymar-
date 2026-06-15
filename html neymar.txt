@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neymar Jr. - Um Gênio do Futebol</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #009c3b, #ffdf00);
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+
+        h1 {
+            text-align: center;
+            color: #009c3b;
+        }
+
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+
+        .highlight {
+            color: #009c3b;
+            font-weight: bold;
+        }
+
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #777;
+        }
+
+
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="container">
+        <h1>Neymar Jr.</h1>
+        <p class="subtitle">Um dos jogadores mais habilidosos da história do futebol</p>
+
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Neymar_2018.jpg" alt="Neymar Jr">
+
+
+        <p>
+            Para mim, <span class="highlight">Neymar Jr.</span> foi um jogador que colocou diversos adversários no chão durante o seu auge no Santos, Barcelona e PSG.
+        </p>
+
+
+        <p>
+            Suas habilidades eram incríveis. Seus dribles, passes, cobranças de falta e finalizações impressionavam torcedores em todo o mundo.
+        </p>
+
+
+        <p>
+            Em seu melhor momento, praticamente ninguém conseguia pará-lo. Muitas vezes, a única maneira de impedir suas jogadas era cometendo faltas.
+        </p>
+
+
+        <p>
+            Neymar esteve entre os melhores jogadores do planeta. Mesmo sem receber todo o reconhecimento que muitos acreditam que merecia, ele construiu uma carreira brilhante e marcou seu nome na história do futebol.
+        </p>
+
+
+        <p>
+            Seu talento, criatividade e habilidade com a bola fizeram dele um dos maiores ídolos brasileiros da sua geração.
+        </p>
+
+
+        <footer>
+            © Neymar Jr. - História de um craque do futebol
+        </footer>
+    </div>
+
+
+</body>
+</html>
